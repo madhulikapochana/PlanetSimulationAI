@@ -1,6 +1,9 @@
 # Planetary Simulation & Asteroid Collision Prediction
 
 A Python application that simulates the motion of planets around the Sun using Newtonian gravitational physics while generating dynamic asteroids and predicting their collision outcomes using a machine learning model. The project combines numerical simulation, object-oriented programming, data generation, and machine learning within an interactive Pygame visualisation.
+<p align="center">
+<img width="396" height="368" alt="image" src="https://github.com/user-attachments/assets/5ee34852-1222-4ce9-a1e6-90bcf1ab7937" />
+</p>
 
 ---
 
@@ -18,6 +21,10 @@ The simulation models the Sun, Mercury, Venus, Earth and Mars using real astrono
 | **R** | Remove all asteroids |
 | **Hover over a planet's orbit** | Highlight the orbit |
 | **Click a planet's orbit** | Display information about the selected planet |
+
+<p align="center">
+<img width="398" height="397" alt="image" src="https://github.com/user-attachments/assets/cf77c5c1-17bc-4f1e-8d43-bb680b22ad0c" />
+</p>
 
 ---
 
@@ -38,6 +45,9 @@ When an asteroid is generated, it is placed at a random orbital distance and ass
 A Random Forest Classifier was trained using thousands of simulated asteroid trajectories. Features including the asteroid's initial position, velocity, orbital distance, mass and radius are used to predict whether it is likely to collide with a planet or continue orbiting safely.
 
 If a collision is predicted, a second machine learning model estimates the most likely target planet. Both the prediction confidence and predicted impact target are displayed within the simulation through an interactive AI analysis panel.
+<p align="center">
+<img width="370" height="310" alt="image" src="https://github.com/user-attachments/assets/e6ee94cb-e8fb-4a02-9001-93aa30965329" />
+</p>
 
 ---
 
@@ -86,3 +96,6 @@ Future improvements I would like to implement include:
 - **Adding collision animations and visual effects** so that asteroid impacts are displayed in a more engaging and realistic way within the simulation.
 
 - **Allowing users to customise asteroid launch parameters**, such as the asteroid's starting position, velocity and mass, to explore how different conditions affect its trajectory and collision outcome.
+
+
+
